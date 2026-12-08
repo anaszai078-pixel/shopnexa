@@ -1,0 +1,8 @@
+{
+  "name": "ShopNexa — Luxury E-Commerce Website Template",
+  "description": "A refined, customizable luxury e-commerce storefront and executive admin template featuring obsidian, warm beige, ivory, and subtle champagne gold aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

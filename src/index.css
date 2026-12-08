@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --sn-bg: #FAF8F5;
+  --sn-surface: #FFFFFF;
+  --sn-surface-beige: #F2ECE1;
+  --sn-surface-ink: #111111;
+  --sn-text: #141414;
+  --sn-text-muted: #5C5852;
+  --sn-border: #E5DEC9;
+  --sn-accent: #B59449;
+  --sn-accent-hover: #9C7D37;
+  --sn-accent-contrast: #FFFFFF;
+  --sn-font-display: "Cormorant Garamond", Georgia, serif;
+  --sn-font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --sn-font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--sn-bg);
+    color: var(--sn-text);
+    font-family: var(--sn-font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--sn-bg);
+    color: var(--sn-text);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--sn-font-display);
+  }
+
+  .font-tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--sn-font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--sn-accent);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
